@@ -1,0 +1,17 @@
+C:\Users\STMary\Documents\NetBeansProjects\prueba\src\main\java\config\Conexion.java
+C:\Users\STMary\Documents\NetBeansProjects\prueba\src\main\java\controlador\ActualizarCantidadControlador.java
+C:\Users\STMary\Documents\NetBeansProjects\prueba\src\main\java\controlador\CarritoControlador.java
+C:\Users\STMary\Documents\NetBeansProjects\prueba\src\main\java\controlador\ConfirmarPagoControlador.java
+C:\Users\STMary\Documents\NetBeansProjects\prueba\src\main\java\controlador\DetallePedidoControlador.java
+C:\Users\STMary\Documents\NetBeansProjects\prueba\src\main\java\controlador\EliminarCarritoControlador.java
+C:\Users\STMary\Documents\NetBeansProjects\prueba\src\main\java\controlador\MisPedidosControlador.java
+C:\Users\STMary\Documents\NetBeansProjects\prueba\src\main\java\controlador\ProductoControlador.java
+C:\Users\STMary\Documents\NetBeansProjects\prueba\src\main\java\controlador\Validar.java
+C:\Users\STMary\Documents\NetBeansProjects\prueba\src\main\java\dao\PedidoDAO.java
+C:\Users\STMary\Documents\NetBeansProjects\prueba\src\main\java\dao\ProductoDAO.java
+C:\Users\STMary\Documents\NetBeansProjects\prueba\src\main\java\dao\UsuarioDAO.java
+C:\Users\STMary\Documents\NetBeansProjects\prueba\src\main\java\modelo\CarritoItem.java
+C:\Users\STMary\Documents\NetBeansProjects\prueba\src\main\java\modelo\DetallePedido.java
+C:\Users\STMary\Documents\NetBeansProjects\prueba\src\main\java\modelo\Pedido.java
+C:\Users\STMary\Documents\NetBeansProjects\prueba\src\main\java\modelo\Producto.java
+C:\Users\STMary\Documents\NetBeansProjects\prueba\src\main\java\modelo\Usuario.java
